@@ -1,0 +1,18 @@
+# v0.1: admit only the reviewed payload and local publication metadata.
+*
+!/.gitignore
+!/LICENSE
+!/SKILL.md
+!/README.md
+!/SOURCE_MAP.md
+!/SHA256.csv
+!/references/
+!/references/pitfalls.md
+!/scripts/
+!/scripts/install.ps1
+!/scripts/install-codex.ps1
+!/scripts/install-claude.ps1
+!/scripts/run.py
+!/unity/
+!/unity/Analyze.cs
+!/unity/Fit.cs
